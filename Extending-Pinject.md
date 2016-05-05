@@ -8,7 +8,7 @@ Pinject is easily extended to meet the specific needs of your application. You c
 
 You can augment the built-in property resolvers by supplying your own.
 
-1. Create a class that implements `org.soulwing.cdi.properties.spi.PropertyResolver`.
+1. Create a class that implements [PropertyResolver] (http://soulwing.github.io/pinject/apidocs/org/soulwing/cdi/properties/spi/PropertyResolver.html)
 2. Place a file in `META-INF/services` on the classpath with the name `org.soulwing.cdi.properties.spi.PropertyResolver` and add the fully-qualified class name(s) of your resolvers(s), one per line.
    
 Each resolver has a priority that determines the order in which resolvers will be consulted during property name resolution -- resolvers with larger numeric values of priority will be consulted before those with smaller values.  
@@ -47,4 +47,3 @@ Before initializing an `Optional` resolver or converter, Pinject invokes the
 dependencies can be satisified.  If and only if your extension returns
 `true`, it is subsequently initialized and used by Pinject to resolve or
 convert property values.
-
