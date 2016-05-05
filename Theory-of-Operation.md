@@ -6,6 +6,7 @@ CDI dependency injection is based on the injection point type, with additional h
 ```
 @Inject @Property
 private String myProperty;
+
 @Inject @Property
 private String myOtherProperty;
 ```
