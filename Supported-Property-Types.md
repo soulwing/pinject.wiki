@@ -11,4 +11,4 @@ The extension has built-in support for injecting property values into injection 
 * `javax.mail.InternetAddress` -- optional; you must include JavaMail on your classpath
 * `javax.ejb.ScheduleExpression` -- optional; supported in Java EE 6+ containers or by including the EJB 3.1 API on your classpath; allows the use of the the same expressions used by the Quartz [CronExpression] (http://www.quartzscheduler.org/api/2.2.1/org/quartz/CronExpression.html) class.
 
-Pinject is easily extended to support other value types by writing a Custom Converter (Extending-Pinject#custom-converters).
+Pinject is easily extended to support other value types by writing a [Custom Converter] (Extending-Pinject#custom-converters).
