@@ -13,7 +13,7 @@ public class MyBean {
   @Inject @Property
   private URL location;
   
-  @Inject @Property(name = 'uniqueIdentifier', value = '42')
+  @Inject @Property(name = "uniqueIdentifier", value = "42")
   private long identifier;
 
 }
