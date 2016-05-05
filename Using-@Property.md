@@ -29,4 +29,4 @@ org.example.MyBean.location=http://www.google.com
 uniqueIdentifier=42
 ```
 
-If you want to customize how property values are resolved, read the section on [Property Resolution] (Property-Resolution).  To learn more about supported types for property injection and how to provide converters for your own value types, read [Supported Types] (Supported-Types).
+To learn more about how property values are resolved, read the section on [Property Resolution] (Property-Resolution).  To learn more about supported types for property injection and how to provide converters for your own value types, read [Supported Types] (Supported-Types).
