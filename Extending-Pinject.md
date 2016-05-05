@@ -23,7 +23,7 @@ Unfortunately, because your resolver will be participating in the processes that
 
 Other value types with well-defined string representations are easily supported by defining your own converter extension.
 
-1. Create a class that implements `org.soulwing.cdi.properties.spi.PropertyConverter`.
+1. Create a class that implements [PropertyConverter] (http://soulwing.github.io/pinject/apidocs/org/soulwing/cdi/properties/spi/PropertyConverter.html).
 2. Place a file in `META-INF/services` on the classpath with the name `org.soulwing.cdi.properties.spi.PropertyConverter` and add the fully-qualified class name(s) of your converter(s), one per line.
    
 Converters are consulted (in an arbitrary order) until one is found which claims to support the type of the injection target.  
