@@ -6,6 +6,9 @@ a JNDI environment variable.  Each `beans.properties` resource  is a file in the
 * [Overriding Properties in Java EE and Web Applications] (#overriding-properties-in-java-ee-and-web-applications)
 * [Resolution Order] (#resolution-order)
 * [Using Unified EL Expressions] (#using-unified-el-expressions)
+  * [Referencing Another Property Value] (#referencing-another-property-value)
+  * [Referencing an Environment Variable] (#referencing-an-environment-variable)
+
 
 ## Placing `beans.properties` Resources on the Classpath
 
@@ -136,7 +139,7 @@ You can use [unified EL expressions] (https://uel.java.net) to reference other p
 
 The value for an injected property may use any combination of literal text and value expressions; `yes, ${name}, you can do this!`
 
-#### Referencing another Property Value
+#### Referencing Another Property Value
 
 When the same value needs to be injected into multiple property injection points, you _cannot_ specify the same `name` attribute of `@Property` at each injection point.  Instead, you need to use an EL expression.
 
@@ -182,7 +185,7 @@ This is especially useful if the `databaseUrl` property will be provided by a sy
 
 The `p`-functions use the same property resolvers in the same order used when finding the value for a property injection point. 
 
-### Referencing Environment Variables
+### Referencing an Environment Variable
 
 You can use EL expressions that invoke an `e`-function to reference the values of system environment variables.  This is especially convenient for substituting values that vary depending on the runtime environment.
 
