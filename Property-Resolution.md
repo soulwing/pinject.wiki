@@ -1,7 +1,7 @@
 Property resolution is the process by which property names are resolved into the corresponding (string) property value.  The extension includes built-in support for resolving property names using system properties, `beans.properties` resources on the classpath, and (if running in a Java EE or Servlet container) `beans.properties` resources in locations specified via 
 a JNDI environment variable.  Each `beans.properties` resource  is a file in the format produced by `java.util.Properties`.
 
-* [Placing `beans.properties` Resources on the Classpath] (#placing-beans-properties-resources-on-the-classpath)
+* [Placing `beans.properties` Resources on the Classpath] (#placing-beansproperties-resources-on-the-classpath)
 * [Overriding Properties During Test Execution] (#overriding-properties-during-test-execution)
 * [Overriding Properties in Java EE and Web Applications] (#overriding-properties-in-java-ee-and-web-applications)
 * [Resolution Order] (#resolution-order)
