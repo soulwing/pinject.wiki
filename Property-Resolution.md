@@ -5,7 +5,7 @@ a JNDI environment variable.  Each `beans.properties` resource  is a file in the
 * [Overriding Properties During Test Execution] (#overriding-properties-during-test-execution)
 * [Overriding Properties in Java EE and Web Applications] (#overriding-properties-in-java-ee-and-web-applications)
 * [Resolution Order] (#resolution-order)
-* [Using Unified EL Expressions) (#using-unified-el-expressions)
+* [Using Unified EL Expressions] (#using-unified-el-expressions)
 
 ## Placing `beans.properties` Resources on the Classpath
 
