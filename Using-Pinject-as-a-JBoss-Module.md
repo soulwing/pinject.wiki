@@ -6,7 +6,7 @@ Obtain the modules distribution for Pinject. You can get it from [Maven Central]
 
 Extract the modules distribution into the base directory of your Wildfly/JBoss installation. It will extract as `modules/org/soulwing/pinject`.
 
-# Using Pinject as a Module
+## Using Pinject as a Module
 
 In your application's dependencies, you need only the `pinject-api` dependency. If using Maven, the following is all you need. Note that the scope here is `provided` so that the JAR for the API will be excluded from the final artifact when your application is built -- it will be provided by the module at runtime.
 
