@@ -1,4 +1,4 @@
-If you plan to deploy your applications in [Wildfly] (http://wildfly.org) or the JBoss EAP (https://www.redhat.com/en/technologies/jboss-middleware/application-platform), you can install Pinject as a module in the container, making it available to all application deployments.
+If you plan to deploy your applications in [Wildfly] (http://wildfly.org) or the [JBoss EAP](https://www.redhat.com/en/technologies/jboss-middleware/application-platform), you can install Pinject as a module in the container, making it available to all application deployments.
 
 ## Installing Pinject as a Module
 
