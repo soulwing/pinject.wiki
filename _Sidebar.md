@@ -2,5 +2,6 @@
 * [Property Resolution] (Property-Resolution)
 * [Supported Property Types] (Supported-Property-Types)
 * [Extending Pinject] (Extending-Pinject)
+* [Using Pinject as a JBoss Module] (Using-Pinject-as-a-JBoss-Module)
 * [Theory of Operation] (Theory-of-Operation)
 * [API Javadocs] (http://soulwing.github.io/pinject/apidocs)
