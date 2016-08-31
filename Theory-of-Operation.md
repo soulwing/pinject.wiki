@@ -5,10 +5,10 @@ CDI dependency injection is based on the injection point type, with additional h
 
 ```
 @Inject @Property
-private String myProperty;
+String myProperty;
 
 @Inject @Property
-private String myOtherProperty;
+String myOtherProperty;
 ```
 
 How will CDI be able to distinguish beans of type String that are created by the extension?  Without further qualification, both `myProperty` and `myOtherProperty` will be injected with the same bean of type String.
@@ -19,16 +19,16 @@ In effect, it's as if we've qualified each of the injection points with a name t
 
 ```
 @Inject @Property(name = "myProperty")
-private String myProperty;
+String myProperty;
 
 @Inject @Property(name = "myOtherProperty")
-private String myOtherProperty;
+String myOtherProperty;
 
 @Produces @Property(name="myProperty")
-public String getMyProperty() { return "foo" }
+String getMyProperty() { return "foo" }
 
 @Produces @Property(name="myOtherProperty")
-public String getMyOtherProperty() { return "bar" }
+String getMyOtherProperty() { return "bar" }
 ```
 
 Of course, because Pinject is doing all of this automatically, we just need to put our qualified property names in a resource that Pinject can locate and it will figure out which properties get injected into which injection points, without requiring us to write producer methods or do the details of qualifying everything uniquely.
