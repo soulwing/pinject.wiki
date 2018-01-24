@@ -1,13 +1,13 @@
 Property resolution is the process by which property names are resolved into the corresponding (string) property value.  The extension includes built-in support for resolving property names using system properties, `beans.properties` resources on the classpath, and (if running in a Java EE or Servlet container) `beans.properties` resources in locations specified via 
 a JNDI environment variable.  Each `beans.properties` resource  is a file in the format produced by `java.util.Properties`.
 
-* [Placing `beans.properties` Resources on the Classpath] (#placing-beansproperties-resources-on-the-classpath)
-* [Overriding Properties During Test Execution] (#overriding-properties-during-test-execution)
-* [Overriding Properties in Java EE and Web Applications] (#overriding-properties-in-java-ee-and-web-applications)
-* [Resolution Order] (#resolution-order)
-* [Using Unified EL Expressions] (#using-unified-el-expressions)
-  * [Referencing Another Property Value] (#referencing-another-property-value)
-  * [Referencing an Environment Variable] (#referencing-an-environment-variable)
+* [Placing `beans.properties` Resources on the Classpath](#placing-beansproperties-resources-on-the-classpath)
+* [Overriding Properties During Test Execution](#overriding-properties-during-test-execution)
+* [Overriding Properties in Java EE and Web Applications](#overriding-properties-in-java-ee-and-web-applications)
+* [Resolution Order](#resolution-order)
+* [Using Unified EL Expressions](#using-unified-el-expressions)
+  * [Referencing Another Property Value](#referencing-another-property-value)
+  * [Referencing an Environment Variable](#referencing-an-environment-variable)
 
 
 ## Placing `beans.properties` Resources on the Classpath
@@ -129,7 +129,7 @@ Resolution stops with the first resolver that provides a value for the named pro
 
 ## Using Unified EL Expressions
 
-You can use [unified EL expressions] (https://uel.java.net) to reference other property values and environment variables in the value of any injected property value.  An EL expression can appear anywhere we would specify a literal string value as the value for an injected property.
+You can use [unified EL expressions](https://uel.java.net) to reference other property values and environment variables in the value of any injected property value.  An EL expression can appear anywhere we would specify a literal string value as the value for an injected property.
 
 * As the `value` attribute for `@Property`
 * In any `beans.properties` file
