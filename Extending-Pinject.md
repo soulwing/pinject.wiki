@@ -1,4 +1,4 @@
-Pinject is easily extended to meet the specific needs of your application. You can provide your own resolvers to handle property resolution from resources other than simple properties files, and you can provide your own converters to handle injection point data types that are not among those handled by the built-in converters.  Your extensions are loaded by Pinject using the [ServiceLoader] (https://docs.oracle.com/javase/8/docs/api/java/util/ServiceLoader.html) mechanism introduced in JDK 6.
+Pinject is easily extended to meet the specific needs of your application. You can provide your own resolvers to handle property resolution from resources other than simple properties files, and you can provide your own converters to handle injection point data types that are not among those handled by the built-in converters.  Your extensions are loaded by Pinject using the [ServiceLoader](https://docs.oracle.com/javase/8/docs/api/java/util/ServiceLoader.html) mechanism introduced in JDK 6.
 
 * [Custom Resolvers](#custom-resolvers)
 * [Custom Converters](#custom-converters)
