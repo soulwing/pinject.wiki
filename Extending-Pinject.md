@@ -1,14 +1,14 @@
 Pinject is easily extended to meet the specific needs of your application. You can provide your own resolvers to handle property resolution from resources other than simple properties files, and you can provide your own converters to handle injection point data types that are not among those handled by the built-in converters.  Your extensions are loaded by Pinject using the [ServiceLoader] (https://docs.oracle.com/javase/8/docs/api/java/util/ServiceLoader.html) mechanism introduced in JDK 6.
 
-* [Custom Resolvers] (#custom-resolvers)
-* [Custom Converters] (#custom-converters)
-* [Optional Resolvers and Converters] (#optional-resolvers-and-converters)
+* [Custom Resolvers](#custom-resolvers)
+* [Custom Converters](#custom-converters)
+* [Optional Resolvers and Converters](#optional-resolvers-and-converters)
 
 ### Custom Resolvers
 
 You can augment the built-in property resolvers by supplying your own.
 
-1. Create a class that implements [PropertyResolver] (http://soulwing.github.io/pinject/apidocs/org/soulwing/cdi/properties/spi/PropertyResolver.html).
+1. Create a class that implements [PropertyResolver](http://soulwing.github.io/pinject/apidocs/org/soulwing/cdi/properties/spi/PropertyResolver.html).
 2. Place a file in `META-INF/services` on the classpath with the name `org.soulwing.cdi.properties.spi.PropertyResolver` and add the fully-qualified class name(s) of your resolvers(s), one per line.
    
 Each resolver has a priority that determines the order in which resolvers will be consulted during property name resolution -- resolvers with larger numeric values of priority will be consulted before those with smaller values.  
@@ -23,7 +23,7 @@ Unfortunately, because your resolver will be participating in the processes that
 
 Other value types with well-defined string representations are easily supported by defining your own converter extension.
 
-1. Create a class that implements [PropertyConverter] (http://soulwing.github.io/pinject/apidocs/org/soulwing/cdi/properties/spi/PropertyConverter.html).
+1. Create a class that implements [PropertyConverter](http://soulwing.github.io/pinject/apidocs/org/soulwing/cdi/properties/spi/PropertyConverter.html).
 2. Place a file in `META-INF/services` on the classpath with the name `org.soulwing.cdi.properties.spi.PropertyConverter` and add the fully-qualified class name(s) of your converter(s), one per line.
    
 Converters are consulted (in an arbitrary order) until one is found which claims to support the type of the injection target.  
@@ -36,7 +36,7 @@ Unfortunately, because your converter will be participating in the processes tha
 
 #### Optional Resolvers and Converters
 
-The SPI provides the [Optional] (http://soulwing.github.io/pinject/apidocs/org/soulwing/cdi/properties/spi/Optional.html) interface which can be implemented by resolver and converter extensions that depend on libraries or other resources which
+The SPI provides the [Optional](http://soulwing.github.io/pinject/apidocs/org/soulwing/cdi/properties/spi/Optional.html) interface which can be implemented by resolver and converter extensions that depend on libraries or other resources which
 may not always be available in the runtime environment.  A resolver or converter that implements this interface is given an opportunity to inspect the runtime environment to determine whether it can be used successfully.
 
 Before initializing an `Optional` resolver or converter, Pinject invokes the `isAvailable` method to allow your extension to check whether its runtime dependencies can be satisified.  If (and only if) your extension returns `true`, it is subsequently initialized and used by Pinject to resolve or convert property values.
